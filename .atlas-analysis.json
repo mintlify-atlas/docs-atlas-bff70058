@@ -1,0 +1,239 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "Serverless Adapter",
+  "projectDescription": "Run Node.js web applications (Express, Fastify, NestJS, etc.) on serverless platforms (AWS Lambda, Azure Functions, GCP, and more).",
+  "theme": "aspen",
+  "primaryColor": "#FF6B35",
+  "lightColor": "#FFB399",
+  "darkColor": "#CC4420",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/adapters",
+              "concepts/frameworks",
+              "concepts/handlers",
+              "concepts/resolvers"
+            ]
+          },
+          {
+            "group": "Cloud Adapters",
+            "pages": [
+              "adapters/aws/overview",
+              "adapters/aws/api-gateway-v1",
+              "adapters/aws/api-gateway-v2",
+              "adapters/aws/alb",
+              "adapters/aws/lambda-edge",
+              "adapters/aws/sqs",
+              "adapters/aws/sns",
+              "adapters/aws/dynamodb",
+              "adapters/aws/eventbridge",
+              "adapters/aws/s3",
+              "adapters/azure/http-trigger",
+              "adapters/gcp/functions",
+              "adapters/firebase/functions",
+              "adapters/digital-ocean/functions",
+              "adapters/huawei/function-graph"
+            ]
+          },
+          {
+            "group": "Framework Integrations",
+            "pages": [
+              "frameworks/express",
+              "frameworks/fastify",
+              "frameworks/nestjs",
+              "frameworks/koa",
+              "frameworks/hapi",
+              "frameworks/trpc",
+              "frameworks/apollo-server",
+              "frameworks/deepkit",
+              "frameworks/polka"
+            ]
+          },
+          {
+            "group": "Handlers",
+            "pages": [
+              "handlers/default",
+              "handlers/aws",
+              "handlers/azure",
+              "handlers/gcp",
+              "handlers/firebase",
+              "handlers/digital-ocean",
+              "handlers/huawei"
+            ]
+          },
+          {
+            "group": "Resolvers",
+            "pages": [
+              "resolvers/promise",
+              "resolvers/callback",
+              "resolvers/aws-context"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/binary-responses",
+              "guides/error-handling",
+              "guides/custom-logging",
+              "guides/response-streaming",
+              "guides/lazy-initialization"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/creating-adapters",
+              "advanced/creating-frameworks",
+              "advanced/creating-handlers",
+              "advanced/creating-resolvers",
+              "advanced/extending-library"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/serverless-adapter",
+              "api/adapter-contract",
+              "api/framework-contract",
+              "api/handler-contract",
+              "api/resolver-contract"
+            ]
+          },
+          {
+            "group": "AWS Adapters",
+            "pages": [
+              "api/adapters/aws/api-gateway-v1",
+              "api/adapters/aws/api-gateway-v2",
+              "api/adapters/aws/alb",
+              "api/adapters/aws/lambda-edge",
+              "api/adapters/aws/sqs",
+              "api/adapters/aws/sns",
+              "api/adapters/aws/dynamodb",
+              "api/adapters/aws/eventbridge",
+              "api/adapters/aws/s3"
+            ]
+          },
+          {
+            "group": "Other Cloud Adapters",
+            "pages": [
+              "api/adapters/azure",
+              "api/adapters/gcp",
+              "api/adapters/firebase",
+              "api/adapters/digital-ocean",
+              "api/adapters/huawei"
+            ]
+          },
+          {
+            "group": "Frameworks",
+            "pages": [
+              "api/frameworks/express",
+              "api/frameworks/fastify",
+              "api/frameworks/koa",
+              "api/frameworks/hapi",
+              "api/frameworks/trpc",
+              "api/frameworks/apollo-server",
+              "api/frameworks/deepkit",
+              "api/frameworks/polka",
+              "api/frameworks/body-parser",
+              "api/frameworks/cors",
+              "api/frameworks/lazy"
+            ]
+          },
+          {
+            "group": "Handlers",
+            "pages": [
+              "api/handlers/default",
+              "api/handlers/aws",
+              "api/handlers/azure",
+              "api/handlers/gcp",
+              "api/handlers/firebase",
+              "api/handlers/digital-ocean",
+              "api/handlers/huawei"
+            ]
+          },
+          {
+            "group": "Resolvers",
+            "pages": [
+              "api/resolvers/promise",
+              "api/resolvers/callback",
+              "api/resolvers/aws-context",
+              "api/resolvers/dummy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-cloud serverless support (AWS, Azure, GCP, Firebase, Digital Ocean, Huawei)",
+    "Multiple Node.js framework integrations (Express, Fastify, NestJS, Koa, Hapi, tRPC, Apollo Server)",
+    "Extensible architecture with adapters, handlers, and resolvers",
+    "AWS Lambda response streaming support",
+    "Binary response handling",
+    "Type-safe with full TypeScript support",
+    "99%+ test coverage",
+    "Zero-config defaults with full customization options"
+  ],
+  "publicApiSurface": [
+    "ServerlessAdapter.new(app)",
+    "setFramework(framework)",
+    "setHandler(handler)",
+    "setResolver(resolver)",
+    "addAdapter(adapter)",
+    "setLogger(logger)",
+    "setBinarySettings(settings)",
+    "setRespondWithErrors(boolean)",
+    "build()",
+    "ApiGatewayV1Adapter",
+    "ApiGatewayV2Adapter",
+    "AlbAdapter",
+    "LambdaEdgeAdapter",
+    "SQSAdapter",
+    "SNSAdapter",
+    "DynamoDBAdapter",
+    "EventBridgeAdapter",
+    "S3Adapter",
+    "AzureAdapter",
+    "GCPAdapter",
+    "FirebaseAdapter",
+    "DigitalOceanAdapter",
+    "HuaweiAdapter",
+    "ExpressFramework",
+    "FastifyFramework",
+    "KoaFramework",
+    "HapiFramework",
+    "TRPCFramework",
+    "ApolloServerFramework",
+    "DeepkitFramework",
+    "PolkaFramework",
+    "DefaultHandler",
+    "AWSHandler",
+    "AzureHandler",
+    "GCPHandler",
+    "FirebaseHandler",
+    "DigitalOceanHandler",
+    "HuaweiHandler",
+    "PromiseResolver",
+    "CallbackResolver",
+    "AWSContextResolver"
+  ]
+}
